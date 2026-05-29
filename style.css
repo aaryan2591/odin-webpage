@@ -1,0 +1,160 @@
+body{
+    font-family: 'Roboto',sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+}
+.header,
+.footer{
+    background-color: #1f2937;
+    
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+.hero{
+    display: flex;
+    gap: 16px;
+}
+.home,
+.logo{
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.links{
+    display: flex;
+    gap: 16px;
+}
+a{
+     text-decoration: none;
+      font-size: 18px;
+    color: #E5E7EB;
+}
+#header{
+     height: 300px;
+    width: 500px;
+}
+.two{
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-around;
+    gap: 32px;
+    align-items: center;
+    padding: 100px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    gap: 12px;
+    
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px;
+    gap: 32px;
+}
+.information{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+.images{
+    display: flex;
+    gap: 32px;
+}
+.img{
+    display: flex;
+    flex-direction: column;
+    max-width: 200px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.text{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.subtext{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+.sign{
+    width: 64px;
+    font-weight: 600;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    padding-left: 24px;
+    padding-right: 24px;
+    border-radius: 8px;
+}
+.quote{
+    background-color: #E5E7EB;
+    color: #1f2937;
+    padding: 32px;
+   display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.quote-text{
+    max-width: 900px;
+    font-size: 36px;
+    font-weight: 300;
+    
+}
+.author{
+    font-size: 18px;
+    font-weight: 900;
+}
+.button,
+.sign{
+    background-color: #3882F6;
+    color: #E5E7EB;
+}
+.button{
+    align-self: center;
+    flex-grow: 1;
+
+    margin: 64px;
+    padding: 32px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 900px;
+    gap: 32px;
+}
+.call{
+    font-weight: 900;
+    padding-bottom: 8px;
+}
+.button-2{
+    border: 3px solid #F9FAF8;
+     padding-bottom: 8px;
+    padding-top: 8px;
+    padding-left: 24px;
+    padding-right: 24px;
+    border-radius: 8px;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E5E7EB;
+    height: 64px;
+}
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+}
